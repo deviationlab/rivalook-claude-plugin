@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rivalook": {
+      "type": "http",
+      "url": "https://mcp.deviantly.ai/mcp/ad-intelligence"
+    }
+  }
+}

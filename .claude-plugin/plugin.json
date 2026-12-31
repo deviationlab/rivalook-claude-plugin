@@ -1,0 +1,27 @@
+{
+  "name": "rivalook",
+  "displayName": "Rivalook - Ad & Brand Intelligence",
+  "version": "1.0.0",
+  "description": "Analyze direct-to-consumer brand positioning, advertising creative mix, campaign longevity, and high-performing messaging angles in Claude. Benchmark store traffic and estimated annual revenue, compare competing brands side by side, discover long-running creative formats, and inspect annotated video hooks.",
+  "author": {
+    "name": "Deviantly",
+    "url": "https://deviantly.ai/claude"
+  },
+  "homepage": "https://deviantly.ai/claude",
+  "repository": "https://github.com/deviationlab/rivalook-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rivalook",
+    "ad-intelligence",
+    "brand-intelligence",
+    "competitive-analysis",
+    "creative-strategy",
+    "dtc-brands",
+    "performance-marketing",
+    "ad-creatives",
+    "selling-angles",
+    "video-hooks",
+    "media-buying",
+    "claude-plugin"
+  ]
+}
